@@ -1,0 +1,645 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header Biru Gradient */
+.header {
+  background: linear-gradient(90deg, #5e40e7, #4a30d8);
+  color: white;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header .logo .icon {
+  background: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header .logo .icon svg {
+  width: 18px;
+  height: 18px;
+  fill: #5e40e7;
+}
+
+.header .logo h1 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.header .logo p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.header .user-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header .user-info {
+  text-align: right;
+}
+
+.header .user-info p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.header .user-info span {
+  font-weight: 600;
+  display: block;
+}
+
+.header .btn-logout {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.header .btn-logout:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  background: white;
+  padding: 12px 24px;
+  border-bottom: 1px solid #dee2e6;
+  gap: 32px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #6c757d;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.nav-item.active {
+  color: #5e40e7;
+  border-bottom: 2px solid #5e40e7;
+}
+
+.nav-item .icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-item .badge {
+  background: #e9ecef;
+  color: #495057;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-size: 12px;
+  margin-left: 6px;
+}
+
+/* Konten Utama */
+.container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  color: #6c757d;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+/* Statistik Cards */
+.stats-cards {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 240px;
+  flex: 1;
+}
+
+.stat-card .info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-card .label {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 4px;
+}
+
+.stat-card .value {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.stat-card .icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.stat-card.green .icon {
+  background: #d4edda;
+  color: #155724;
+}
+
+.stat-card.blue .icon {
+  background: #cce5ff;
+  color: #0056b3;
+}
+
+.stat-card.purple .icon {
+  background: #e2e2f8;
+  color: #5e40e7;
+}
+
+/* Tabel Transaksi */
+.table-container {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-top: 24px;
+}
+
+.table-header {
+  background: #1a1a2e;
+  color: white;
+  padding: 12px 16px;
+  display: grid;
+  grid-template-columns: 60px 1fr 1fr 1fr 1fr 1fr 1fr;
+  font-weight: 600;
+  font-size: 14px;
+  border-bottom: 1px solid #333;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 60px 1fr 1fr 1fr 1fr 1fr 1fr;
+  padding: 16px;
+  border-bottom: 1px solid #dee2e6;
+  align-items: center;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-cell {
+  padding: 0 8px;
+  font-size: 14px;
+}
+
+.table-cell.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.table-cell.user-info .name {
+  font-weight: 500;
+}
+
+.table-cell.user-info .email {
+  font-size: 12px;
+  color: #6c757d;
+}
+
+.table-cell.dates {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.table-cell.location {
+  font-size: 12px;
+  color: #495057;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-badge.aktif {
+  background: #007bff;
+  color: white;
+}
+
+.status-badge.selesai {
+  background: #28a745;
+  color: white;
+}
+
+.action-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.select-status {
+  padding: 4px 8px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+}
+
+.btn-update {
+  padding: 4px 12px;
+  background: #e9ecef;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-update:hover {
+  background: #dee2e6;
+}
+
+/* Footer Help Button */
+.help-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #343a40;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .stat-card {
+    min-width: 100%;
+  }
+
+  .table-header,
+  .table-row {
+    grid-template-columns: 50px 1fr 1fr 1fr 1fr 1fr 1fr;
+    font-size: 12px;
+  }
+
+  .table-cell {
+    padding: 0 4px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .header .user-actions {
+    justify-content: center;
+  }
+}
+
+/* Tombol Aksi di Tabel Pengguna */
+.btn-yellow {
+  background: #ffc107;
+  color: #212529;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-yellow:hover {
+  background: #e0a800;
+}
+
+.btn-green {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-green:hover {
+  background: #218838;
+}
+
+.btn-red {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-red:hover {
+  background: #c82333;
+}
+
+/* Status Badge Tambahan */
+.status-badge.nonaktif {
+  background: #dc3545;
+  color: white;
+}
+
+/* Tombol Tambah Mobil */
+.btn-add-mobil {
+  background: #5e40e7;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+
+.btn-add-mobil:hover {
+  background: #4a30d8;
+}
+
+/* Tombol Edit & Hapus */
+.btn-edit {
+  background: transparent;
+  border: none;
+  color: #007bff;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.btn-edit:hover {
+  color: #0056b3;
+}
+
+.btn-delete {
+  background: transparent;
+  border: none;
+  color: #dc3545;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.btn-delete:hover {
+  color: #c82333;
+}
+
+/* Modal Overlay */
+.modal-backdrop {
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.modal-header {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.modal-footer {
+  border-top: 1px solid #dee2e6;
+}
+
+/* Status Badge untuk Tidak Tersedia */
+.status-badge.nonaktif {
+  background: #ffc107;
+  color: #212529;
+}
+
+/* Tombol Tambah Mobil */
+.btn-add-mobil {
+  background: #5e40e7;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+
+.btn-add-mobil:hover {
+  background: #4a30d8;
+}
+
+/* Tombol Edit & Hapus */
+.btn-edit {
+  background: transparent;
+  border: none;
+  color: #007bff;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.btn-edit:hover {
+  color: #0056b3;
+}
+
+.btn-delete {
+  background: transparent;
+  border: none;
+  color: #dc3545;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.btn-delete:hover {
+  color: #c82333;
+}
+
+/* Modal Overlay */
+.modal-backdrop {
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.modal-header {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.modal-footer {
+  border-top: 1px solid #dee2e6;
+}
+
+/* Status Badge untuk Tidak Tersedia */
+.status-badge.nonaktif {
+  background: #ffc107;
+  color: #212529;
+}
+
+/* Form Input */
+.form-input {
+  padding: 8px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: #5e40e7;
+  box-shadow: 0 0 0 2px rgba(94, 64, 231, 0.2);
+}
+
+.form-input-sm {
+  padding: 4px 8px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* Tombol Tambah */
+.btn-add {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-add:hover {
+  background: #218838;
+}
+
+/* Tombol Edit */
+.btn-update {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-update:hover {
+  background: #0056b3;
+}
+
+/* Tombol Hapus */
+.btn-delete {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s;
+}
+
+.btn-delete:hover {
+  background: #c82333;
+}
+
+/* Status Badge untuk Tidak Tersedia */
+.status-badge.nonaktif {
+  background: #ffc107;
+  color: #212529;
+}

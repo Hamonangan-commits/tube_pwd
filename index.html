@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RentalKu — Demo Sistem Rental Mobil</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">R</div><div><b>RentalKu</b><small>Car Rental Management</small></div></div>
+    <div class="side-label">MENU UTAMA</div>
+    <button class="nav active" data-page="dashboard"><span>▦</span> Dashboard</button>
+    <button class="nav" data-page="cars"><span>🚘</span> Kelola Mobil</button>
+    <button class="nav" data-page="transactions"><span>▤</span> Transaksi <i id="nav-count">0</i></button>
+    <button class="nav" data-page="users"><span>♙</span> Pengguna</button>
+    <div class="side-bottom"><div class="demo-note"><b>Mode demonstrasi</b><p>Data contoh tersimpan di browser ini.</p></div><button class="nav" id="reset-data"><span>↻</span> Reset data demo</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="mobile-menu">☰</button><div class="crumb">RentalKu <span>/</span> <b id="crumb">Dashboard</b></div><div class="top-actions"><span class="demo-pill">● DEMO</span><div class="avatar">AD</div><div><b>Admin Demo</b><small>Administrator</small></div></div></header>
+    <section class="content">
+      <div class="welcome"><div><p class="eyebrow">OVERVIEW</p><h1 id="page-title">Dashboard</h1><p class="muted" id="page-desc">Ringkasan aktivitas penyewaan mobil.</p></div><div class="date-chip" id="today"></div></div>
+      <div id="view"></div>
+      <footer>RentalKu Demo <span>•</span> Data fiktif untuk keperluan presentasi</footer>
+    </section>
+  </main>
+  <div class="toast" id="toast"></div>
+  <script src="./app.js"></script>
+</body></html>
